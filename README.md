@@ -1,63 +1,22 @@
-<h1 align="center">Hi <img alt = gif src ="hand.gif" width= "20"/>, I am Himanshu Gupta</h1>
+# Hi, I'm Himanshu Gupta
 
-<h3 align="center">I'm a passionate MERN Stack Web Developer and Programmer in Python , Java and CPP. My expertise lies in building robust APIs and backend solutions, primarily using Node.js. My journey in tech has been driven by a relentless pursuit of knowledge and an unwavering commitment to quality.</h3>
+Full stack developer building AI-backed web apps: RAG systems, code analysis tools, and the products around them.
+B.Tech CSE (Software Product Engineering), Kalvium × Lovely Professional University, 2024–2028.
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=itzhimanshugt=Profile%20views&color=0e75b6&style=flat" alt="itzhimanshugt" /> </p>
+**Open to internships** · [LinkedIn](https://www.linkedin.com/in/himanshu-gupta-327589321) · [Email](mailto:himanshukvs70@gmail.com)
 
-<p align="center">
-  
-- 🌱 I'm currently expanding my skill set by diving deep into React.js
-    
-- 🧷 This learning path is part of my goal to enhance my understanding of full-stack development. 
+## Featured projects
 
-- 👯 I’m looking to collaborate on ... Any Open Source Project 
+| Project | What it does | Stack |
+|---|---|---|
+| **[VerifAI](https://github.com/itzhimanshugt/team03-65-Sprint-2)** · [live](https://verifai-vysj.onrender.com) | RAG assistant that answers financial advisors' questions only from 20 approved documents, with page-level citations and a refusal gate. 59 merged PRs, 124 tests, CI. | Python, FastAPI, ChromaDB, Gemini |
+| **[Dejavu](https://github.com/Axceint/Dejavu)** · [live](https://dejavu-app.streamlit.app/) | Code plagiarism detector for Python, C++ and Java that catches renamed, reordered and AI-rewritten copies without an LLM. Built at Code Fuzion 2026. | Python, tree-sitter, Streamlit |
+| **[swarm](https://github.com/itzhimanshugt/swarm)** | Concurrent multi-agent orchestrator for OpenCode, with benchmarking and tracing. | Rust |
 
-- 🤝 I'm looking to team-up for ... Hackathons, coding events and projects.
+## Stack
 
-- 🤔 I’m looking for help with ... Understanding concepts of DSA 
+Python · JavaScript · TypeScript · Java · C++ · React · Next.js · Node.js · Express · FastAPI · MongoDB · PostgreSQL · ChromaDB · Docker · GitHub Actions
 
-- 🔭 I’m currently completing my graduation in **BTech CSE SPE** at **LPU**
+## Open source
 
-- 👨‍💻 All of my public work can be viewed in the [Repository Section](https://github.com/itzhimanshugt?tab=repositories)
-
-- 💬 Ask me about **ANYTHING RELATED TO MY SPECIALITIES**
-
-
-</p>
-
-## 📫 How to reach me:
-[<img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:himanshukvs70@gmail.com)
-
-## 🏆 Github Status
-
-<img width="300" align="right" alt="coder.gif" src="coder1.gif" />
-
-![Himanshu's github stats](https://github-readme-stats.vercel.app/api?username=itzhimanshugt&show_icons=true&hide_border=true&bg&theme=material-palenight)
-
-## 👨‍💻 Tech Stack I am Familiar With
-
-<p align="center">
-<br/>
-
-<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge" />  
-<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img alt="C++" src="https://img.shields.io/badge/c++%20-%2300599C.svg?&style=for-the-badge&logo=c%2B%2B&ogoColor=white" style="margin:2px;"/>
-<img alt="NodeJS" src="https://img.shields.io/badge/Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge" />
-<img alt="Git" src="https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=white" style="margin:2px;"/>
-<img alt="GitHub" src="https://img.shields.io/badge/github%20-%23121011.svg?&style=for-the-badge&logo=github&logoColor=white" style="margin:2px;"/>
-<img alt="HTML" src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white&style=for-the-badge" />
-<img alt="CSS3" src="https://img.shields.io/badge/css3%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white" style="margin:2px;"/>
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=white&style=for-the-badge" />
-<img alt="React" src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=white&style=for-the-badge" />
-<img alt="ExpressJS" src="https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=fff&style=for-the-badge" />
-<img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white" />
-<br/>
-
-<h1 align="center">Core Values</h1>
-
-- Lifelong Learning: Continuously updating my skills and knowledge.
-
-- Collaboration: Strong believer in the power of teamwork.
-
-- Quality-Driven: Commitment to writing clean, efficient, and maintainable code.
-
+- [payloadcms/payload#19553](https://github.com/payloadcms/payload/pull/19553): admin UI button style fix (in review)
