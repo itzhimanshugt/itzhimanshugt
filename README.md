@@ -11,7 +11,6 @@ B.Tech CSE (Software Product Engineering), Kalvium × Lovely Professional Univer
 |---|---|---|
 | **[VerifAI](https://github.com/itzhimanshugt/team03-65-Sprint-2)** · [live](https://verifai-vysj.onrender.com) | RAG assistant that answers financial advisors' questions only from 20 approved documents, with page-level citations and a refusal gate. 59 merged PRs, 124 tests, CI. | Python, FastAPI, ChromaDB, Gemini |
 | **[Dejavu](https://github.com/Axceint/Dejavu)** · [live](https://dejavu-app.streamlit.app/) | Code plagiarism detector for Python, C++ and Java that catches renamed, reordered and AI-rewritten copies without an LLM. First runner-up at Code Fuzion 2026. | Python, tree-sitter, Streamlit |
-| **[swarm](https://github.com/itzhimanshugt/swarm)** | Concurrent multi-agent orchestrator for OpenCode, with benchmarking and tracing. | Rust |
 
 ## Stack
 
